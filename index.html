@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="crypode-build" content="crypode-build-2026-09-25c">
+<meta name="crypode-build" content="crypode-build-2026-11-14-gcc">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -10,9 +10,9 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <!-- SEO -->
-<title>Oman Gratuity Calculator: Royal Decree 53/2023 | Crypode</title>
-<meta name="description" content="Calculate your end-of-service gratuity in Oman under Royal Decree 53/2023, Article 61, using the Ministry of Labour method, with the full working.">
-<meta name="keywords" content="Oman gratuity calculator, end of service benefits Oman, Royal Decree 53/2023, Article 61 gratuity, Oman labour law gratuity, expat gratuity Oman">
+<title>GCC Gratuity Calculator: Oman, UAE, Saudi, Qatar, Bahrain &amp; Kuwait | Crypode</title>
+<meta name="description" content="Calculate your end-of-service gratuity in Oman, the UAE, Saudi Arabia, Qatar, Bahrain or Kuwait from your actual dates, under each country's labour law, with the full working.">
+<meta name="keywords" content="gratuity calculator, Oman gratuity calculator, UAE gratuity calculator, Saudi end of service calculator, Qatar gratuity calculator, Bahrain indemnity calculator, Kuwait indemnity calculator, end of service benefits GCC, Royal Decree 53/2023">
 <meta name="author" content="Crypode">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#0D0D0D">
@@ -20,18 +20,18 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Crypode">
 <meta property="og:locale" content="en_GB">
-<meta property="og:title" content="Oman Gratuity Calculator | Crypode">
-<meta property="og:description" content="Your end-of-service gratuity under Royal Decree 53/2023, calculated from your actual dates with the Ministry of Labour method.">
+<meta property="og:title" content="GCC Gratuity Calculator | Crypode">
+<meta property="og:description" content="End-of-service gratuity for Oman, the UAE, Saudi Arabia, Qatar, Bahrain and Kuwait, calculated from your actual dates with the full working.">
 <meta property="og:url" content="https://gratuity.crypode.com/">
 <meta property="og:image" content="https://gratuity.crypode.com/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Oman Gratuity Calculator | Crypode">
+<meta property="og:image:alt" content="GCC Gratuity Calculator | Crypode">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Oman Gratuity Calculator | Crypode">
-<meta name="twitter:description" content="Your end-of-service gratuity under Royal Decree 53/2023, calculated from your actual dates with the Ministry of Labour method.">
+<meta name="twitter:title" content="GCC Gratuity Calculator | Crypode">
+<meta name="twitter:description" content="End-of-service gratuity for Oman, the UAE, Saudi Arabia, Qatar, Bahrain and Kuwait, calculated from your actual dates with the full working.">
 <meta name="twitter:image" content="https://gratuity.crypode.com/og.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Oman Gratuity Calculator", "description": "Calculate your end-of-service gratuity in Oman under Royal Decree 53/2023, Article 61, using the Ministry of Labour method, with the full working.", "url": "https://gratuity.crypode.com/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": ["en"], "image": "https://gratuity.crypode.com/og.png", "offers": {"@type": "Offer", "price": "10", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "Crypode", "url": "https://crypode.com/", "logo": "https://crypode.com/og-image.png"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "GCC Gratuity Calculator", "description": "Calculate your end-of-service gratuity in Oman, the UAE, Saudi Arabia, Qatar, Bahrain or Kuwait from your actual dates, under each country's labour law, with the full working.", "url": "https://gratuity.crypode.com/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": ["en"], "image": "https://gratuity.crypode.com/og.png", "offers": {"@type": "Offer", "price": "10", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}, "publisher": {"@type": "Organization", "name": "Crypode", "url": "https://crypode.com/", "logo": "https://crypode.com/og-image.png"}}</script>
 <!-- /SEO -->
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -97,6 +97,9 @@
   .grat-notes { margin: 0; padding-inline-start: 20px; color: var(--cream-soft); font-size: 0.88rem; line-height: 1.65; }
   .grat-notes li { margin-bottom: 8px; }
   .grat-notes li.warn { color: #E8C97A; }
+  [hidden] { display: none !important; }
+  .chk-inline { display: flex !important; align-items: center; gap: 10px; text-transform: none !important; letter-spacing: 0 !important; color: var(--cream-soft) !important; font-size: 0.92rem !important; cursor: pointer; }
+  .chk-inline input { width: 18px; height: 18px; accent-color: var(--gold); flex: none; }
   .result-item .result-label small { display: block; font-size: 0.78rem; color: var(--text-muted); margin-top: 2px; }
   @media print {
     #cpPrintSheet .grat-total { font-size: 20pt; color: #A07830 !important; margin: 2px 0 4px; }
@@ -188,8 +191,8 @@
   <div class="hero-bg"></div>
   <div class="hero-content">
     <div class="eyebrow">💼 Paid Tool</div>
-    <h1>Oman Gratuity <span class="sub">Calculator</span></h1>
-    <p>Your end-of-service gratuity under Oman Labour Law (Royal Decree 53/2023, Article 61), calculated from your actual dates using the Ministry of Labour method, with a full breakdown you can print.</p>
+    <h1>GCC Gratuity <span class="sub">Calculator</span></h1>
+    <p>Your end-of-service gratuity in Oman, the UAE, Saudi Arabia, Qatar, Bahrain or Kuwait, calculated from your actual dates under each country's labour law, with a full breakdown you can print.</p>
   </div>
 </section>
 
@@ -201,6 +204,22 @@
       <div class="tool-card">
         <h2>Your Employment</h2>
         <div class="form-group">
+          <label for="country">Country you work in</label>
+          <select id="country" onchange="setCountry(this.value)">
+            <option value="OM">Oman</option>
+            <option value="AE">United Arab Emirates</option>
+            <option value="SA">Saudi Arabia</option>
+            <option value="QA">Qatar</option>
+            <option value="BH">Bahrain</option>
+            <option value="KW">Kuwait</option>
+          </select>
+          <span class="hint" id="countryHint">Private-sector employment under Oman Labour Law (Royal Decree 53/2023).</span>
+        </div>
+        <div class="form-group gcc-only" id="grpNational" hidden>
+          <label for="gNational">Nationality</label>
+          <select id="gNational"><option value="no">Expatriate</option><option value="yes" id="gNationalYes">National</option></select>
+        </div>
+        <div class="form-group om-only">
           <label for="coverage">Social Protection Fund coverage</label>
           <select id="coverage">
             <option value="no">Not covered — most expatriate workers</option>
@@ -220,11 +239,24 @@
           </div>
         </div>
         <div class="form-group">
-          <label for="salary">Final monthly basic salary (OMR)</label>
+          <label for="salary" id="salaryLabel">Final monthly basic salary (OMR)</label>
           <input type="number" id="salary" placeholder="e.g. 600" step="0.001" min="0" inputmode="decimal">
-          <span class="hint">Basic salary only, as shown in your contract or payslip. Housing, transport and other allowances are not included.</span>
+          <span class="hint" id="salaryHint">Basic salary only, as shown in your contract or payslip. Housing, transport and other allowances are not included.</span>
         </div>
-        <div class="form-group">
+        <div class="form-group gcc-only" id="grpAllow" hidden>
+          <label for="gAllow" id="gAllowLabel">Fixed monthly allowances</label>
+          <input type="number" id="gAllow" placeholder="e.g. 2500" step="0.001" min="0" inputmode="decimal">
+          <span class="hint" id="gAllowHint"></span>
+        </div>
+        <div class="form-group gcc-only" id="grpHousingKind" hidden>
+          <label class="chk-inline"><input type="checkbox" id="gHousingKind"> Employer provides housing instead of a housing allowance</label>
+          <span class="hint">Housing in kind counts as two months' basic salary a year (Article 2).</span>
+        </div>
+        <div class="form-group gcc-only" id="grpContract" hidden>
+          <label for="gContract">Contract type</label>
+          <select id="gContract"><option value="unlimited">Open-ended (unlimited)</option><option value="fixed">Fixed-term</option></select>
+        </div>
+        <div class="form-group om-only">
           <label for="allowances">Monthly allowances (OMR) — optional</label>
           <input type="number" id="allowances" placeholder="e.g. 250" step="0.001" min="0" inputmode="decimal">
           <span class="hint">For reference only; not used in the statutory calculation.</span>
@@ -235,15 +267,15 @@
           <div class="form-group">
             <label for="excludedDays">Unpaid leave days</label>
             <input type="number" id="excludedDays" placeholder="0" step="1" min="0" inputmode="numeric">
-            <span class="hint">Unpaid special leave counts as service but is excluded from gratuity.</span>
+            <span class="hint" id="exHint">Unpaid special leave counts as service but is excluded from gratuity.</span>
           </div>
           <div class="form-group">
-            <label for="settled">Gratuity already paid (OMR)</label>
+            <label for="settled" id="settledLabel">Gratuity already paid (OMR)</label>
             <input type="number" id="settled" placeholder="0" step="0.001" min="0" inputmode="decimal">
             <span class="hint">Any end-of-service amount already settled for this employment.</span>
           </div>
         </div>
-        <div class="form-group">
+        <div class="form-group om-only">
           <label for="scheme">Employer savings or supplementary scheme</label>
           <select id="scheme">
             <option value="no">No</option>
@@ -279,7 +311,7 @@
 
 <footer>
   <p>© 2026 <a href="https://crypode.com">Crypode</a> · Muscat, Oman · Money. Faith. Life in the Gulf.</p>
-  <p style="margin-top:8px;">Built by <a href="https://github.com/myselzstore/gcc-gratuity-calculator" target="_blank">Fahad Al Rawahi</a></p>
+  <p style="margin-top:8px;">Built by <a href="https://crypode.com/#about">Fahad Al Rawahi</a></p>
 </footer>
 
 
@@ -489,9 +521,11 @@ const CrypodeLicense = (() => {
 </script>
 <script>
   function resetForm() {
-    ['startDate','endDate','salary','allowances','excludedDays','settled'].forEach(id => document.getElementById(id).value = '');
+    ['startDate','endDate','salary','allowances','excludedDays','settled','gAllow'].forEach(id => document.getElementById(id).value = '');
+    document.getElementById('gNational').value = 'no'; document.getElementById('gContract').value = 'unlimited'; document.getElementById('gHousingKind').checked = false;
     document.getElementById('coverage').value = 'no';
     document.getElementById('scheme').value = 'no';
+    setCountry(val('country'));
     document.getElementById('reason').value = 'resignation';
     lastGratuityHtml = '';
     document.getElementById('resultsContainer').innerHTML = '<p class="placeholder">Enter your employment details to calculate your gratuity</p>';
@@ -523,6 +557,7 @@ const CrypodeLicense = (() => {
 
   async function calculateGratuity() {
     if (!CrypodeLicense.requireUnlocked()) return;
+    if (val('country') !== 'OM') return calculateGcc();
     const inp = {
       coverage: val('coverage'), start: val('startDate'), end: val('endDate'),
       salary: val('salary'), allowances: val('allowances'),
@@ -584,13 +619,14 @@ const CrypodeLicense = (() => {
         <ul class="grat-notes">${noteItems}</ul>
       </div>`;
 
-    lastGratuityHtml = html;
+    lastGratuityHtml = html; lastGcc = null;
     document.getElementById('resultsContainer').innerHTML = html +
       `<div class="result-actions"><button class="btn-primary" onclick="printGratuity()">🖨️ Print / Save PDF</button></div>`;
   }
 
   let lastGratuityHtml = '';
   function printGratuity() {
+    if (lastGcc) return printGcc();
     CrypodePrint.print({
       title: 'Oman End-of-Service Gratuity Estimate',
       bodyHtml: lastGratuityHtml,
@@ -598,6 +634,109 @@ const CrypodeLicense = (() => {
       disclaimer: 'This calculator provides an estimate based on Article 61 of Oman Labour Law (Royal Decree 53/2023) and the Ministry of Labour calculation method. It is not legal advice. Contractual benefits, employer savings programmes, Social Protection Law coverage, excluded periods of leave, settlements and other circumstances may affect the final entitlement.'
     });
   }
+
+  /* ── Country switch (Oman keeps its original form and engine) ── */
+  let OM_REASON_HTML = null, lastGcc = null;
+  const HINTS = {
+    OM: 'Private-sector employment under Oman Labour Law (Royal Decree 53/2023).',
+    AE: 'Private-sector employment in the UAE mainland under Federal Decree-Law 33/2021. DIFC and ADGM have their own rules.',
+    SA: 'Private-sector employment under the Saudi Labor Law. Applies to Saudi and non-Saudi workers.',
+    QA: 'Private-sector employment under Qatar Labour Law 14/2004.',
+    BH: 'Private-sector employment of non-Bahraini workers under Labour Law 36/2012 and the SIO end-of-service scheme.',
+    KW: 'Private-sector, monthly-paid employment under Kuwait Labour Law 6/2010.'
+  };
+  function setCountry(c) {
+    const reason = document.getElementById('reason');
+    if (OM_REASON_HTML === null) OM_REASON_HTML = reason.innerHTML;
+    const om = c === 'OM', C = om ? null : GccGratuity.COUNTRY[c];
+    document.querySelectorAll('.om-only').forEach(e => { e.hidden = !om; });
+    document.querySelectorAll('.gcc-only').forEach(e => { e.hidden = true; });
+    document.getElementById('countryHint').textContent = HINTS[c];
+    const cur = om ? 'OMR' : C.cur;
+    document.getElementById('salaryLabel').textContent = `Final monthly basic salary (${cur})`;
+    document.getElementById('settledLabel').textContent = `Gratuity already paid (${cur})`;
+    document.getElementById('salaryHint').textContent = om || c === 'AE' || c === 'QA'
+      ? 'Basic salary only, as shown in your contract or payslip. Housing, transport and other allowances are not included.'
+      : 'Basic salary as shown in your contract or payslip. Add fixed allowances in the next box.';
+    document.getElementById('exHint').textContent = om
+      ? 'Unpaid special leave counts as service but is excluded from gratuity.'
+      : 'Days of unpaid leave or absence; they are taken off your service.';
+    if (om) { reason.innerHTML = OM_REASON_HTML; }
+    else {
+      reason.innerHTML = Object.entries(C.reasons).map(([v, t]) => `<option value="${v}">${t}</option>`).join('');
+      if (C.nat) { document.getElementById('grpNational').hidden = false; document.getElementById('gNationalYes').textContent = C.nat; }
+      if (C.allow) {
+        document.getElementById('grpAllow').hidden = false;
+        document.getElementById('gAllowLabel').textContent = `Fixed monthly allowances (${cur})${c === 'BH' ? ' — optional' : ''}`;
+        document.getElementById('gAllowHint').textContent = c === 'SA'
+          ? 'Housing, transport and other fixed allowances. Saudi end-of-service uses the actual wage, including these.'
+          : c === 'KW' ? 'Housing, transport and other regular allowances. Kuwait\'s indemnity uses the full wage, including these.'
+          : 'Only if your wage registered with the SIO includes allowances. Check your SIO statement; leave empty to use basic salary.';
+      }
+      if (c === 'SA') document.getElementById('grpHousingKind').hidden = false;
+      if (c === 'KW') document.getElementById('grpContract').hidden = false;
+    }
+    document.getElementById('resultsContainer').innerHTML = '<p class="placeholder">Enter your employment details to calculate your gratuity</p>';
+    lastGratuityHtml = ''; lastGcc = null;
+  }
+
+  function calculateGcc() {
+    const c = val('country');
+    const inp = { start: val('startDate'), end: val('endDate'), salary: val('salary'), allow: val('gAllow'),
+      excludedDays: val('excludedDays'), settled: val('settled'), reason: val('reason'), national: val('gNational'),
+      contract: val('gContract'), housingKind: document.getElementById('gHousingKind').checked };
+    const r = GccGratuity.calculate(c, inp);
+    if (r.error === 'dates') return showError('Please enter your employment start date and last working day.');
+    if (r.error === 'order') return showError('The last working day must be after the start date.');
+    if (r.error === 'salary') return showError('Please enter your final monthly basic salary.');
+    displayGcc(inp, r);
+  }
+
+  function displayGcc(inp, r) {
+    const C = r.C, m = n => GccGratuity.money(n, C);
+    let html;
+    if (r.notApplicable) {
+      html = `<div class="result-box"><h3>Statutory gratuity does not apply</h3>
+        <p class="grat-formula">In ${C.name}, nationals are covered by the national pension and social insurance system instead of the expatriate end-of-service gratuity. Your end-of-service benefits come through that system and your employer's policies.</p>
+        <p class="grat-formula" style="margin-top:10px">Choose "Expatriate" to see the statutory gratuity estimate.</p></div>`;
+    } else {
+      const lines = [];
+      lines.push(`<div class="result-item"><span class="result-label">${r.basis}${r.wage !== r.basic ? '<small>Basic salary plus allowances' + (inp.housingKind ? ' and housing in kind' : '') + '</small>' : ''}</span><span class="result-value">${m(r.wage)}</span></div>`);
+      lines.push(`<div class="result-item"><span class="result-label">Total service<small>${fmtDate(inp.start)} – ${fmtDate(inp.end)}</small></span><span class="result-value">${span(r.service)}</span></div>`);
+      r.lines.forEach(([label, sub, amt]) => lines.push(`<div class="result-item"><span class="result-label">${label}<small>${sub}</small></span><span class="result-value">${amt < 0 ? '− ' + m(-amt) : m(amt)}</span></div>`));
+      if (r.excluded > 0) lines.push(`<div class="result-item"><span class="result-label">Unpaid leave excluded</span><span class="result-value">${r.excluded} days</span></div>`);
+      if (r.settled > 0) lines.push(`<div class="result-item"><span class="result-label">Less: already paid</span><span class="result-value">− ${m(r.settled)}</span></div>`);
+      const formula = r.formula.slice();
+      if (r.settled > 0) formula.push(`Less already paid: ${m(r.gross)} − ${m(r.settled)} = ${m(r.net)}`);
+      html = `
+      <div class="result-box">
+        <h3>Estimated Gratuity</h3>
+        <div class="grat-total">${m(r.net)}</div>
+        <div class="grat-sub">${C.reasons[inp.reason] || ''} · ${C.short} · Legal basis: ${C.law}</div>
+        ${lines.join('')}
+      </div>
+      <div class="result-box">
+        <h3>How it was calculated</h3>
+        <div class="grat-formula">${formula.map(f => `<div>${f.replace(/(\d[\d,]*\.\d+ [A-Z]{3})/g, '<code>$1</code>')}</div>`).join('')}</div>
+      </div>`;
+    }
+    const notes = (r.notApplicable ? [] : r.notes).map(([cls, t]) => `<li class="${cls}">${t}</li>`);
+    notes.push(`<li>This estimate uses the statutory minimum in ${C.law}. Your contract, an employer scheme, unpaid leave, settlements or other circumstances may change your final entitlement.</li>`);
+    html += `<div class="result-box"><h3>Notes</h3><ul class="grat-notes">${notes.join('')}</ul></div>`;
+    lastGratuityHtml = html; lastGcc = C;
+    document.getElementById('resultsContainer').innerHTML = html +
+      `<div class="result-actions"><button class="btn-primary" onclick="printGratuity()">🖨️ Print / Save PDF</button></div>`;
+  }
+
+  function printGcc() {
+    const C = lastGcc;
+    CrypodePrint.print({
+      title: `${C.short} End-of-Service Gratuity Estimate`,
+      bodyHtml: lastGratuityHtml, branded: true, lang: 'en', dir: 'ltr',
+      disclaimer: `This calculator provides an estimate based on ${C.law}. It is not legal advice. Contractual benefits, employer schemes, excluded periods of leave, settlements and other circumstances may affect the final entitlement.`
+    });
+  }
+  document.addEventListener('DOMContentLoaded', () => setCountry(val('country')));
 
   function showError(msg) {
     document.getElementById('resultsContainer').innerHTML = `<div class="error">${msg}</div>`;
@@ -763,6 +902,180 @@ const OmanGratuity = (() => {
   }
   return { calculate, years, parse };
 })();
+</script>
+<script>
+/* ── GCC end-of-service engines (UAE, Saudi Arabia, Qatar, Bahrain, Kuwait) ──
+   Oman keeps its own engine (OmanGratuity). Every function here is statutory minimum for private-sector employees.
+   Sources checked Nov 2026: UAE Decree-Law 33/2021 Art. 51; Saudi Labor Law Arts 84–88 (HRSD); Qatar Law 14/2004 Art. 54;
+   Bahrain Law 36/2012 Art. 116 + SIO scheme for non-Bahrainis from 1 Mar 2024; Kuwait Law 6/2010 Arts 51–53. */
+const GccGratuity = (() => {
+  const DAY = 86400000;
+  const BH_SIO = Date.UTC(2024, 2, 1);   // 1 March 2024: non-Bahraini end-of-service moves to SIO contributions
+
+  const COUNTRY = {
+    AE: { name: 'United Arab Emirates', short: 'UAE', cur: 'AED', dec: 2, law: 'Article 51, Federal Decree-Law 33/2021',
+      allow: false, nat: 'UAE national', reasons: { resignation: 'Resignation', termination: 'Termination by employer', expiry: 'Contract ended / not renewed', retirement: 'Retirement' } },
+    SA: { name: 'Saudi Arabia', short: 'Saudi Arabia', cur: 'SAR', dec: 2, law: 'Articles 84–85, Saudi Labor Law',
+      allow: true, nat: null, reasons: { resignation: 'Resignation (Article 85)', termination: 'Termination by employer', expiry: 'Fixed-term contract ended', art81: 'Left because the employer breached the contract (Article 81)', art87: 'Force majeure, or a woman leaving within 6 months of marriage / 3 months of childbirth (Article 87)', misconduct: 'Dismissed under Article 80' } },
+    QA: { name: 'Qatar', short: 'Qatar', cur: 'QAR', dec: 2, law: 'Article 54, Qatar Labour Law 14/2004',
+      allow: false, nat: 'Qatari national', reasons: { resignation: 'Resignation', termination: 'Termination by employer', expiry: 'Contract ended / not renewed', misconduct: 'Dismissed without notice for gross misconduct (Article 61)' } },
+    BH: { name: 'Bahrain', short: 'Bahrain', cur: 'BHD', dec: 3, law: 'Article 116, Labour Law 36/2012 and the SIO scheme',
+      allow: true, nat: 'Bahraini national', reasons: { resignation: 'Resignation', termination: 'Termination by employer', expiry: 'Contract ended / not renewed', misconduct: 'Dismissed for gross misconduct (Article 107)' } },
+    KW: { name: 'Kuwait', short: 'Kuwait', cur: 'KWD', dec: 3, law: 'Articles 51–53, Kuwait Labour Law 6/2010',
+      allow: true, nat: null, reasons: { resignation: 'Resignation', termination: 'Termination by employer', expiry: 'Fixed-term contract ended', marriage: 'A woman resigning within 1 year of marriage', misconduct: 'Dismissed for misconduct (Article 41)' } }
+  };
+
+  const parse = s => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || ''); return m ? Date.UTC(+m[1], +m[2] - 1, +m[3]) : NaN; };
+  const addYears = (t, n) => { const d = new Date(t); return Date.UTC(d.getUTCFullYear() + n, d.getUTCMonth(), d.getUTCDate()); };
+  function years(a, b) { if (!(b > a)) return 0; let n = 0; while (addYears(a, n + 1) <= b) n++; return n + (b - addYears(a, n)) / DAY / 365; }
+  function ymd(a, b) {
+    const A = new Date(a), B = new Date(b);
+    let y = B.getUTCFullYear() - A.getUTCFullYear(), m = B.getUTCMonth() - A.getUTCMonth(), d = B.getUTCDate() - A.getUTCDate();
+    if (d < 0) { m--; d += new Date(Date.UTC(B.getUTCFullYear(), B.getUTCMonth(), 0)).getUTCDate(); }
+    if (m < 0) { y--; m += 12; }
+    return { y, m, d };
+  }
+  const tiers = (t, cut) => [Math.min(t, cut), Math.max(t - cut, 0)];
+
+  function calculate(c, inp) {
+    const C = COUNTRY[c]; if (!C) return { error: 'country' };
+    const S = parse(inp.start), last = parse(inp.end);
+    const basic = +inp.salary, allow = C.allow ? Math.max(0, +inp.allow || 0) : 0;
+    const excluded = Math.max(0, +inp.excludedDays || 0), settled = Math.max(0, +inp.settled || 0);
+    if (isNaN(S) || isNaN(last)) return { error: 'dates' };
+    if (last < S) return { error: 'order' };
+    if (!(basic > 0)) return { error: 'salary' };
+    const E = last + DAY;
+    const service = ymd(S, E), served = years(S, E);
+    const t = Math.max(0, served - excluded / 365);           // service that counts
+    const reason = inp.reason, notes = [], lines = [], formula = [];
+    const r = { country: c, C, basic, allow, excluded, settled, service, served, t, notes, lines, formula, reason };
+    if (C.nat && inp.national === 'yes') { r.notApplicable = true; return r; }
+
+    if (c === 'AE') {
+      const day = basic / 30, [a, b] = tiers(t, 5);
+      let gross = day * (21 * a + 30 * b);
+      const cap = basic * 24; let capped = false;
+      if (gross > cap) { gross = cap; capped = true; }
+      if (t < 1) { gross = 0; notes.push(['warn', 'Gratuity in the UAE needs at least one year of continuous service, so the estimate is zero.']); }
+      const alt = t < 1 ? 0 : Math.min(cap, basic * 12 / 365 * (21 * a + 30 * b));
+      r.basis = 'Final basic salary'; r.wage = basic;
+      lines.push(['Years 1–5', `21 days × ${yr(a)}`, day * 21 * a]);
+      if (b > 0) lines.push(['After 5 years', `30 days × ${yr(b)}`, day * 30 * b]);
+      formula.push(`Daily basic wage: ${m(basic, C)} ÷ 30 = ${m(day, C)}`);
+      formula.push(`${m(day, C)} × (21 × ${yr(a)}${b > 0 ? ` + 30 × ${yr(b)}` : ''}) = ${m(day * (21 * a + 30 * b), C)}`);
+      if (capped) { formula.push(`Capped at 2 years' basic salary: ${m(cap, C)}`); notes.push(['', 'The total is capped at two years\' basic salary.']); }
+      if (t >= 1) notes.push(['', `Some employers work out the daily wage as basic × 12 ÷ 365 instead of ÷ 30. That method gives ${m(alt, C)}.`]);
+      notes.push(['', 'Resigning does not reduce gratuity under the current UAE law. It is due within 14 days of the contract ending.']);
+      notes.push(['', 'Employees in the DIFC, ADGM or an employer savings scheme (such as DEWS) follow different rules.']);
+      r.gross = gross;
+    }
+
+    if (c === 'SA') {
+      const housingKind = inp.housingKind === true;
+      const wage = basic + allow + (housingKind ? basic * 2 / 12 : 0);
+      const [a, b] = tiers(t, 5);
+      const full = wage * (0.5 * a + b);
+      let factor = 1, why = '';
+      if (reason === 'misconduct') { factor = 0; why = 'Dismissal under Article 80 removes the end-of-service award.'; }
+      else if (reason === 'resignation') {
+        if (t < 2) { factor = 0; why = 'Resigning with under 2 years of service earns no end-of-service award (Article 85).'; }
+        else if (t < 5) { factor = 1 / 3; why = 'Resigning with 2–5 years of service earns one third of the award (Article 85).'; }
+        else if (t < 10) { factor = 2 / 3; why = 'Resigning with 5–10 years of service earns two thirds of the award (Article 85).'; }
+        else why = 'With 10 or more years of service, resigning earns the full award (Article 85).';
+      }
+      r.basis = 'Final actual wage'; r.wage = wage;
+      lines.push(['Years 1–5', `½ month × ${yr(a)}`, wage * 0.5 * a]);
+      if (b > 0) lines.push(['After 5 years', `1 month × ${yr(b)}`, wage * b]);
+      formula.push(`Actual wage: ${m(basic, C)} basic${allow ? ` + ${m(allow, C)} allowances` : ''}${housingKind ? ` + ${m(basic * 2 / 12, C)} housing in kind (2 months' basic a year)` : ''} = ${m(wage, C)}`);
+      formula.push(`${m(wage, C)} × (½ × ${yr(a)}${b > 0 ? ` + ${yr(b)}` : ''}) = ${m(full, C)}`);
+      if (factor !== 1) { formula.push(`${factor === 0 ? 'Not payable' : `× ${factor === 1 / 3 ? '⅓' : '⅔'}`} for ${reason === 'misconduct' ? 'Article 80 dismissal' : 'resignation'} = ${m(full * factor, C)}`); lines.push(['Reduction', reason === 'misconduct' ? 'Article 80' : `Resignation (${factor === 0 ? 'none payable' : factor === 1 / 3 ? '⅓ payable' : '⅔ payable'})`, -(full - full * factor)]); }
+      if (why) notes.push([factor < 1 ? 'warn' : '', why]);
+      notes.push(['', 'The award is based on the actual wage: basic pay plus fixed allowances such as housing and transport. Commissions can be excluded by agreement (Article 86).']);
+      notes.push(['', 'It must be paid within one week of the end of employment, or two weeks if you resigned (Article 88).']);
+      r.gross = full * factor; r.full = full;
+    }
+
+    if (c === 'QA') {
+      const day = basic / 30;
+      let gross = day * 21 * t;
+      if (t < 1) { gross = 0; notes.push(['warn', 'Gratuity in Qatar needs at least one year of continuous service, so the estimate is zero.']); }
+      if (reason === 'misconduct') { gross = 0; notes.push(['warn', 'Dismissal without notice for gross misconduct under Article 61 removes the gratuity.']); }
+      r.basis = 'Final basic salary'; r.wage = basic;
+      lines.push(['Service', `3 weeks × ${yr(t)}`, day * 21 * t]);
+      formula.push(`Daily basic wage: ${m(basic, C)} ÷ 30 = ${m(day, C)}`);
+      formula.push(`${m(day, C)} × 21 days × ${yr(t)} = ${m(day * 21 * t, C)}`);
+      if (gross > 0) notes.push(['', `Three weeks per year is the legal minimum; many contracts give more. Worked out as basic × 12 ÷ 365 per day instead, the estimate would be ${m(basic * 12 / 365 * 21 * t, C)}.`]);
+      notes.push(['', 'Resigning does not reduce gratuity in Qatar. If your employer runs a more generous retirement scheme, it may replace this gratuity.']);
+      r.gross = gross;
+    }
+
+    if (c === 'BH') {
+      const wage = basic + allow;
+      const preEnd = Math.min(E, BH_SIO);
+      const preRaw = S < BH_SIO ? years(S, preEnd) : 0;
+      const postRaw = E > BH_SIO ? years(Math.max(S, BH_SIO), E) : 0;
+      let ex = excluded / 365; const exPost = Math.min(postRaw, ex); ex -= exPost; const exPre = Math.min(preRaw, ex);
+      const pre = preRaw - exPre, post = postRaw - exPost;
+      const [pa, pb] = tiers(pre, 3);
+      let preAmt = wage * (0.5 * pa + pb);
+      const low = Math.max(0, Math.min(post, 3 - preRaw));       // SIO years still in the first-3-years band
+      const sio = wage * 12 * (0.042 * low + 0.084 * (post - low));
+      if (reason === 'misconduct') { preAmt = 0; notes.push(['warn', 'Dismissal for gross misconduct under Article 107 removes the employer-paid indemnity for service before March 2024. Ask the SIO how it treats the contributions made since then.']); }
+      r.basis = 'Final wage'; r.wage = wage; r.pre = pre; r.post = post;
+      if (pre > 0) lines.push(['Before 1 Mar 2024 (employer)', `½ month × ${yr(pa)}${pb > 0 ? ` + 1 month × ${yr(pb)}` : ''}`, preAmt]);
+      if (post > 0) lines.push(['From 1 Mar 2024 (SIO)', `${low > 0 ? `4.2% × ${yr(low)}` : ''}${low > 0 && post - low > 0 ? ' + ' : ''}${post - low > 0 ? `8.4% × ${yr(post - low)}` : ''}`, sio]);
+      if (pre > 0) formula.push(`Employer part: ${m(wage, C)} × (½ × ${yr(pa)}${pb > 0 ? ` + ${yr(pb)}` : ''}) = ${m(wage * (0.5 * pa + pb), C)}`);
+      if (post > 0) formula.push(`SIO part: ${m(wage, C)} × 12 × (${low > 0 ? `4.2% × ${yr(low)}` : ''}${low > 0 && post - low > 0 ? ' + ' : ''}${post - low > 0 ? `8.4% × ${yr(post - low)}` : ''}) = ${m(sio, C)}`);
+      if (pre > 0 && post > 0) formula.push(`Total: ${m(preAmt, C)} + ${m(sio, C)} = ${m(preAmt + sio, C)}`);
+      if (pre > 0 && post > 0) notes.push(['', 'Your service spans the change on 1 March 2024. Service before it is paid by your employer under Article 116; from that date your employer pays monthly contributions to the Social Insurance Organization (SIO), which pays that part.']);
+      else if (post > 0) notes.push(['', 'All your service is after 1 March 2024, so your end-of-service benefit is paid by the SIO from your employer\'s monthly contributions.']);
+      if (post > 0) notes.push(['warn', 'The SIO part is an estimate using your current wage for every month. The exact figure depends on the wage registered each month; your SIO statement shows it.']);
+      notes.push(['', 'Resigning does not reduce end-of-service benefits in Bahrain.']);
+      r.gross = preAmt + sio; r.preAmt = preAmt; r.sio = sio;
+    }
+
+    if (c === 'KW') {
+      const wage = basic + allow, [a, b] = tiers(t, 5);
+      const days = 15 * a + 30 * b;
+      let full = wage / 26 * days; const cap = wage * 18; let capped = false;
+      if (full > cap) { full = cap; capped = true; }
+      const alt = Math.min(cap, wage / 30 * days);
+      let factor = 1, why = '';
+      const fixed = inp.contract === 'fixed';
+      if (reason === 'misconduct') { factor = 0; why = 'Dismissal for misconduct under Article 41 removes the indemnity.'; }
+      else if (reason === 'resignation' && !fixed) {
+        if (t < 3) { factor = 0; why = 'Resigning from an open-ended contract with under 3 years of service earns no indemnity (Article 53).'; }
+        else if (t < 5) { factor = 0.5; why = 'Resigning with 3–5 years of service earns half the indemnity (Article 53).'; }
+        else if (t < 10) { factor = 2 / 3; why = 'Resigning with 5–10 years of service earns two thirds of the indemnity (Article 53).'; }
+        else why = 'With 10 or more years of service, resigning earns the full indemnity (Article 53).';
+      } else if (reason === 'resignation' && fixed) why = 'The resignation reductions in Article 53 apply to open-ended contracts; this estimate shows the full amount for a fixed-term contract.';
+      r.basis = 'Final wage'; r.wage = wage;
+      lines.push(['Years 1–5', `15 days × ${yr(a)}`, wage / 26 * 15 * a]);
+      if (b > 0) lines.push(['After 5 years', `30 days × ${yr(b)}`, wage / 26 * 30 * b]);
+      formula.push(`Wage: ${m(basic, C)} basic${allow ? ` + ${m(allow, C)} allowances` : ''} = ${m(wage, C)}; daily wage ${m(wage, C)} ÷ 26 working days = ${m(wage / 26, C)}`);
+      formula.push(`${m(wage / 26, C)} × (15 × ${yr(a)}${b > 0 ? ` + 30 × ${yr(b)}` : ''}) = ${m(wage / 26 * days, C)}`);
+      if (capped) formula.push(`Capped at 18 months' wage: ${m(cap, C)}`);
+      if (factor !== 1) { formula.push(`${factor === 0 ? 'Not payable' : `× ${factor === 0.5 ? '½' : '⅔'}`} for ${reason === 'misconduct' ? 'Article 41 dismissal' : 'resignation'} = ${m(full * factor, C)}`); lines.push(['Reduction', reason === 'misconduct' ? 'Article 41' : `Resignation (${factor === 0 ? 'none payable' : factor === 0.5 ? '½ payable' : '⅔ payable'})`, -(full - full * factor)]); }
+      if (why) notes.push([factor < 1 ? 'warn' : '', why]);
+      notes.push(['', `Kuwait's courts work out the daily wage on 26 working days, which is what this estimate uses. On 30 days instead, the ${factor !== 1 ? 'full ' : ''}amount would be ${m(alt, C)}${factor !== 1 && factor > 0 ? ` (${m(alt * factor, C)} after the reduction)` : ''}.`]);
+      if (capped) notes.push(['', 'The indemnity is capped at one and a half years\' wage.']);
+      notes.push(['', 'The wage includes regular allowances (housing, transport and similar) but not one-off bonuses or expense refunds.']);
+      notes.push(['', 'Kuwaiti nationals: end-of-service indemnity interacts with PIFSS social security, so check your figure with PIFSS or your employer.']);
+      r.gross = full * factor; r.full = full;
+    }
+
+    r.net = Math.max(0, r.gross - settled);
+    if (settled > 0) notes.push(['', 'The amount you entered as already paid has been deducted.']);
+    if (excluded > 0) notes.push(['', `${excluded} unpaid leave days have been excluded from your service.`]);
+    return r;
+  }
+
+  const m = (n, C) => `${Number(n).toLocaleString('en-US', { minimumFractionDigits: C.dec, maximumFractionDigits: C.dec })} ${C.cur}`;
+  const yr = n => (Math.round(n * 1000) / 1000).toLocaleString('en-US', { maximumFractionDigits: 3 }) + ' yrs';
+  return { calculate, COUNTRY, money: m, yr };
+})();
+
 </script>
 </body>
 </html>
